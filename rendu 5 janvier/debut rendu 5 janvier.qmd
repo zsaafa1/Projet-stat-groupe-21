@@ -7,15 +7,37 @@ geometry:
   - right=2cm
   - bottom=2cm
 ---
-![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
 
+![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
 
 \textbf{\Large Groupe 21} : OBALA Joy, ZENASNI Safa, GAUCHER Quentin
 
 \bigskip
 
-\textbf{\Large Sujet : }
+\textbf{\Large Sujet }: Existe-t-il différents profils d'élèves qui réussissent en mathématiques ?
+
+## Partie 1
 
 ## \textbf{\Large Réferences bibliographiques} :
 
 ## Introduction :
+
+## Partie 2
+
+L’analyse repose sur le questionnaire élève de l’enquête PISA 2022, qui rassemble 613 744 répondants répartis dans les différents pays participants et documentés par 1 278 variables. Pour répondre à la problématique, le champ est restreint à la France, soit un échantillon de 6 770 élèves âgés de 15 ans, tous considérés avec un poids identique .
+
+Pour savoir s’il existe différents profils d’élèves qui réussissent en mathématiques, il faut définir comment mesurer cette réussite. Nous retenons donc comme variable d’intérêt le **score en mathématiques** : PV1MATH à PV10MATH . Dans la base PISA, la performance en mathématiques est mesurée par dix valeurs plausibles (`PV1MATH` à `PV10MATH`), construites pour estimer le niveau réel de culture mathématique des élèves. Pour cette première phase nous retenons **la moyenne de ces dix valeurs** afin de disposer d’un indicateur de réussite pour chaque élève. Cet indicateur permet de situer l'ensemble de l'échantillon français et de définir la réussite en mathématiques
+
+Pour chercher s’il existe plusieurs profils parmi ces élèves qui réussissent, on a sélectionné des variables du questionnaire élève autour de cinq thèmes :
+
+- **Le rapport aux maths** : goût et facilité dans la matière (`ST268`), confiance en soi (`ST290`, `ST291`), anxiété (`ST292`) et croyances sur les capacités en maths (`ST263`).
+
+- **Les habitudes de travail et le soutien** : participation et attention en cours (`ST293`), types d’exercices vus en classe (`ST275`, `ST276`, `ST289`), heures de cours (`ST059`), temps passé sur les devoirs (`ST296`) et recours à des cours particuliers ou du soutien (`ST297`).
+
+- **Le climat en classe** : note donnée aux cours de maths (`ST272`), soutien du prof (`ST270`), discipline en classe (`ST273`) et façon d’enseigner (`ST283`, `ST285`).
+
+- **Les traits personnels** : persévérance (`ST307`), rigueur (`ST309`), curiosité (`ST301`), goût pour les exercices difficiles (`ST340`), gestion du stress (`ST345`) et contrôle des émotions (`ST313`).
+
+- **La situation personnelle et familiale** : niveau scolaire (`ST001`, `ST002`), genre (`ST004`), diplômes et suivi des parents (`ST005` à `ST008`, `ST300`), origine et langue parlée (`ST019`, `ST022`), équipements et livres à la maison (`ST250`, `ST255`, `ST256`), milieu social perçu (`ST259`), habitudes de vie et écrans (`ST294`, `ST295`, `ST322`) et projets d’études ou de métier (`ST327`, `ST329`).
+
+**Qualité des données** 
