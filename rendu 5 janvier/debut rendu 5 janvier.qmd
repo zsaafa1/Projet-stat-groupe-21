@@ -20,8 +20,8 @@ geometry:
 
 ## \textbf{\Large Réferences bibliographiques} :
 
-## Introduction :
 
+ ---------------------------------------
 ## Partie 2
 
 L’analyse repose sur le questionnaire élève de l’enquête PISA 2022, qui rassemble 613 744 répondants répartis dans les différents pays participants et documentés par 1 278 variables. Pour répondre à la problématique, le champ est restreint à la France, soit un échantillon de 6 770 élèves âgés de 15 ans, tous considérés avec un poids identique .
@@ -40,4 +40,16 @@ Pour chercher s’il existe plusieurs profils parmi ces élèves qui réussissen
 
 - **La situation personnelle et familiale** : niveau scolaire (`ST001`, `ST002`), genre (`ST004`), diplômes et suivi des parents (`ST005` à `ST008`, `ST300`), origine et langue parlée (`ST019`, `ST022`), équipements et livres à la maison (`ST250`, `ST255`, `ST256`), milieu social perçu (`ST259`), habitudes de vie et écrans (`ST294`, `ST295`, `ST322`) et projets d’études ou de métier (`ST327`, `ST329`).
 
-**Qualité des données** 
+**Qualité des données**
+
+Après extraction des variables sélectionnées, la base de travail sur la France compte **260 colonnes** pour **6 770 élèves**. Un premier état des lieux montre que notre indicateur de score moyen en mathématiques contient aucune valeur manquante.
+ 
+ 
+
+
+![](~/work/Projet-stat-groupe-21/images/hist_score_maths.png){width="60%" fig-align="center"}
+ 
+
+
+
+
