@@ -44,4 +44,8 @@ Pour chercher s’il existe plusieurs profils parmi ces élèves qui réussissen
 
 Après extraction des variables sélectionnées, la base de travail sur la France compte **260 colonnes** pour **6 770 élèves**. Un premier état des lieux montre que notre indicateur de score moyen en mathématiques contient aucune valeur manquante.
 
-![](~/work/Projet-stat-groupe-21/images/hist_score_maths.png){width="60%" fig-align="center"}
+![Distribution score en maths](~/work/Projet-stat-groupe-21/images/hist_score_maths.png){width="60%" fig-align="center"}
+
+Sur l’échantillon français, le score moyen en mathématiques est de 468,2 points, avec une médiane à 470,8 points et un écart-type de 90,9 *(Figure 1)*. La moitié centrale des élèves se situe entre 399.8 et 33,9 points, avec des scores allant de 223,4 à 729,6 points . Le seuil de 533,9 points permet ainsi d’isoler le quart d’élèves qui réussissent le mieux.
+
+Après avoir caractérisé le niveau en mathématiques, l’étude de quelques variables explicatives permet de décrire le profil général de l’échantillon français sur les 5 thèmes retenus. Du côté du rapport aux mathématiques, \*\*\[X\] %\*\* des élèves déclarent aimer la matière (« d’accord » ou « tout à fait d’accord » avec le fait qu’elle fasse partie de leurs matières préférées), contre \*\*\[X\] %\*\* qui ne sont pas de cet avis \*(Figure 2)\*. Concernant les habitudes de travail, \[X\] %\*\* consacrent \*\*\[modalité principale, ex. 30 minutes ou moins par jour\]\*\* à leurs devoirs de mathématiques. Enfin, sur le plan sociodémographique, l’échantillon est équilibré entre filles (\*\*\[X\] %\*\*) et garçons (\*\*\[X\] %\*\*).
