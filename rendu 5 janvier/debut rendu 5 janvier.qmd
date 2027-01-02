@@ -1,14 +1,27 @@
+
 ---
+title: "Note exploratoire"
 format: pdf
+header-includes:
+  - \usepackage{float}
 editor: visual
 geometry:
   - top=1.5cm
   - left=2cm
   - right=2cm
   - bottom=2cm
+execute: 
+  echo: false 
+  warning: false 
+  message: false
 ---
 
-![](~/work/Projet-stat-groupe-21/images/ensai_logo.png){width="45%" fig-align="left"}
+```{r}
+data_finale<-readRDS("~/work/Projet-stat-groupe-21/data/data_finale.rds")
+```
+
+![](../images/ensai_logo.png){width="45%" fig-align="left" fig-pos="H"}
+
 
 \textbf{\Large Groupe 21} : OBALA Joy, ZENASNI Safa, GAUCHER Quentin
 
@@ -16,9 +29,57 @@ geometry:
 
 \textbf{\Large Sujet }: Existe-t-il différents profils d'élèves qui réussissent en mathématiques ?
 
-## Partie 1
 
-## \textbf{\Large Réferences bibliographiques} :
+
+# Partie 1
+
+Réussir en mathématiques est souvent présenté comme une affaire de don : on serait « bon en maths » ou on ne le serait pas. Pourtant, les performances sont loin d'être uniformes. Selon l'enquête internationale PISA 2025, le score moyen des élèves français de 15 ans est de 458 points en culture mathématique, en baisse de 16 points par rapport à 2022, et la part d'élèves en difficulté est passée de 29 % à 36 % (DEPP, 2026). Derrière ces moyennes se cachent de fortes disparités entre élèves. 
+
+Cette note exploratoire cherche à comprendre ce qui est associé à ces différences. Plus précisément : la réussite en mathématiques est-elle liée à des caractéristiques individuelles et sociales ? Les élèves ayant des performances similaires en mathématiques présentent ils des caractéristiques communes ? 
+
+Nous explorerons trois pistes. La première concerne l'hérédité, à partir d'une étude de jumeaux (Davis *et al.*, 2014). La seconde porte sur le sexe, à partir des analyses de la DEPP. La troisième s'intéresse à l'origine sociale et à la question de la reproduction sociale, à partir des données de l'INSEE et des résultats PISA de l'OCDE. Nous formulerons ensuite des hypothèses sur la façon dont ces facteurs se combinent, afin de dégager des pistes d'analyse pour la suite du projet. 
+
+## Être bon en maths est-il héréditaire ?
+
+La question de l’origine des capacités mathématiques intéresse les scientifiques depuis plusieurs décennies. Certaines familles comptent plusieurs personnes particulièrement à l’aise avec les chiffres, ce qui a longtemps alimenté l’idée d’une « génétique adaptée aux maths ». Des chercheurs ont donc cherché à comprendre si cette aptitude pouvait avoir une origine génétique certaines études montrent une influence génétique mais partielle.  
+
+Une étude menée dans le cadre du projet britannique TEDS (*Twins Early Development Study*) a montré que certaines compétences mathématiques présentent une certaine héritabilité (Davis *et al.*, 2014). Avec le modèle classique de jumeaux, l'héritabilité des mathématiques est estimée à 0,51, l’environnement partagé à 0,21 et l'environnement propre à chaque jumeau à 0,27, environ la moitié des différences de scores entre enfants de cet échantillon est associée à des différences génétiques.  
+
+Cette étude soulève le problème de la mesure de la réussite en maths ; peut-elle être déterminée biologiquement en s’appuyant sur les capacités des parents ?  
+
+Néanmoins de nombreux enseignants insistent sur le fait que la discipline s’apprend progressivement. Globalement, si les capacités mathématiques pourraient dépendre de facteurs génétiques, ce qui peut expliquer pourquoi certains élèves semblent progresser plus rapidement que d’autres, les différences peuvent provenir de nombreux autres éléments.  
+
+## Réussite en maths, une affaire de sexe ?
+
+Plusieurs sources statistiques permettent de documenter les performances des filles et garçons en mathématiques (Etève, Garnero et Paillet). En septembre 2017, la DEPP a mis en place des évaluations nationales auprès des élèves de sixième et de seconde ; à la rentrée 2024, tous les niveaux de l’école élémentaire, la sixième, la quatrième et la seconde ont été évalués de façon exhaustive. 
+
+Ces résultats présentent une certaine tendance qui donnerait presque envie de conclure ; si les filles obtiennent de meilleurs résultats que les garçons dans cette discipline en tout début de scolarité – à l’école maternelle et en début de CP, les écarts s’inversent à partir du milieu de l’année de CP, et s’accentuent à l’école primaire. Lors des six dernières années, les écarts de résultats en faveur des garçons ont augmenté en sixième. Globalement, les garçons réussissent bien mieux que les filles lors des épreuves de vitesse ; les filles ont un très léger avantage aux épreuves de calcul posé et de géométrie. 
+
+Ainsi cette analyse questionne sur les déterminants de la réussite en mathématique. Les garçons sont-ils prédéterminés à réussir dans certaines branches de mathématiques ? Doit-on soulever un caractère sociologique notamment la socialisation primaire comment déterminant de la réussite en mathématiques ? 
+
+## Et d’un point de vue socio-économique, le problème de la reproduction sociale
+
+Selon l’INSEE dans son étude publié en novembre 2025, les écarts de compétence apparaissent très tôt ; dès l’entrée en maternelle.  
+
+Elle analyse les résultats PISA 2022 et les séparent en deux groupes, le score moyen en mathématiques pour les élèves de 15 ans venant de milieu très favorisé et ceux venant de milieu très défavorisé. On voit donc que les compétences acquises par les élèves diffèrent fortement selon leur origine sociale. Les inégalités commencent à se former même avant l’entrée à l’école. Dès l’entrée en maternelle, les enfants dont les parents sont de milieu social très favorisé ont des acquis nettement supérieurs aux enfants des familles de milieu défavorisé.
+
+De plus d’après l’OCDE, dans les résultats PISA 2022, seulement 7 % des élèves français issus de milieux défavorisés atteignent le quart supérieur des performances en mathématiques. Ces élèves que l’organisation qualifie d’« académiquement résilients » sont donc considéré comme des cas à part ; des individus qui ne suivent pas la tendance de leur groupe.  
+
+Ces analyses mettent en évidence un réel écart entre les deux catégories d’élèves et questionne sur des potentielles aptitudes à réussir en mathématiques lorsqu’on vient de milieu favorisé donc un cadre socio-économique favorable. Ainsi l’origine sociale peut se présenter comme un déterminant de la réussite en mathématiques.  
+
+## Rien, et simplement un apprentissage rigoureux ?
+
+à faire...
+
+---
+
+# Bibliographie
+
+* **Davis O. S. P., Band G., Pirinen M. *et al.*** (2014), « The correlation between reading and mathematics ability at age twelve has a substantial genetic component », *Nature Communications*, vol. 5, article n° 4204.
+* **DEPP** (2026), *Enquête internationale PISA 2025 : résultats en culture mathématique*, Ministère de l'Éducation nationale.
+* **Etève Y., Garnero M., Paillet V.**, « Évolution des écarts de performances entre filles et garçons en mathématiques, au fil du temps et de la scolarité », *Note d'Information*, DEPP.
+* **Insee** (2025), « Inégalités sociales dans l’enseignement scolaire », *Insee Références*, édition novembre 2025.
+* **OCDE** (2023), *Résultats du PISA 2022 (Volume I) : Les savoirs et savoir-faire des élèves – France*, Éditions OCDE, Paris.
 
 ------------------------------------------------------------------------
 
@@ -42,10 +103,130 @@ Pour chercher s’il existe plusieurs profils parmi ces élèves qui réussissen
 
 **Qualité des données**
 
-Après extraction des variables sélectionnées, la base de travail sur la France compte **260 colonnes** pour **6 770 élèves**. Un premier état des lieux montre que notre indicateur de score moyen en mathématiques contient aucune valeur manquante.
+```{r}
+#| echo: false
 
-![Distribution score en maths](~/work/Projet-stat-groupe-21/images/hist_score_maths.png){width="60%" fig-align="center"}
 
-Sur l’échantillon français, le score moyen en mathématiques est de 468,2 points, avec une médiane à 470,8 points et un écart-type de 90,9 *(Figure 1)*. La moitié centrale des élèves se situe entre 399.8 et 33,9 points, avec des scores allant de 223,4 à 729,6 points . Le seuil de 533,9 points permet ainsi d’isoler le quart d’élèves qui réussissent le mieux.
+vars_souhaitees <- list(
+  c("SCORE_MATH"),
+  c("GOUT_MATHS", "GOUT_MATH"),
+  c("TEMPS_DEVOIRS"),
+  c("BRUIT_CLASSE"),
+  c("GOUT_COMPLEXITE"),
+  c("LIVRE_MAISON", "LIVRES_MAISON"),
+  c("SEXE")
+)
 
-Après avoir caractérisé le niveau en mathématiques, l’étude de quelques variables explicatives permet de décrire le profil général de l’échantillon français sur les 5 thèmes retenus. Du côté du rapport aux mathématiques, \*\*\[X\] %\*\* des élèves déclarent aimer la matière (« d’accord » ou « tout à fait d’accord » avec le fait qu’elle fasse partie de leurs matières préférées), contre \*\*\[X\] %\*\* qui ne sont pas de cet avis \*(Figure 2)\*. Concernant les habitudes de travail, \[X\] %\*\* consacrent \*\*\[modalité principale, ex. 30 minutes ou moins par jour\]\*\* à leurs devoirs de mathématiques. Enfin, sur le plan sociodémographique, l’échantillon est équilibré entre filles (\*\*\[X\] %\*\*) et garçons (\*\*\[X\] %\*\*).
+noms_data <- names(data_finale)
+cols_exactes <- sapply(vars_souhaitees, function(candidats) {
+  trouve <- noms_data[tolower(noms_data) %in% tolower(candidats)]
+  if (length(trouve) == 0) NA_character_ else trouve
+})
+
+if (any(is.na(cols_exactes))) {
+  stop("Variable(s) manquante(s) dans data_finale.rds : ",
+       paste(sapply(vars_souhaitees[is.na(cols_exactes)], `[`, 1), collapse = ", "))
+}
+
+nb_na <- sapply(data_finale[cols_exactes], function(x) sum(is.na(x)))
+pct_na <- round(nb_na / nrow(data_finale) * 100, 1)
+
+tableau_vars <- data.frame(
+  Variable = cols_exactes,
+  Espace = "",
+  Code_PISA = c(
+    "Moyenne PV1MATH-PV10MATH", "ST268Q01JA", "ST296Q01JA",
+    "ST273Q02JA", "ST340Q07JA", "ST255Q01JA", "ST004Q01TA"
+  ),
+  Description = c(
+    "Score moyen en maths",
+    "Goût pour les maths",
+    "Temps quotidien de devoirs en maths",
+    "Bruit et désordre en cours de maths",
+    "Goût pour les problèmes complexes",
+    "Nombre de livres à la maison",
+    "Sexe de l'élève"
+  ),
+  Type = c(
+    "Quantitative continue",
+    "Qualitative ordinale",
+    "Qualitative ordinale",
+    "Qualitative ordinale",
+    "Qualitative ordinale",
+    "Qualitative ordinale",
+    "Qualitative nominale"
+  ),
+  NA_info = paste0(nb_na, " (", pct_na, " %)")
+)
+
+knitr::kable(
+  tableau_vars,
+  col.names = c("Nom", "", "Code PISA", "Définition", "Type", "Valeurs manquantes"),
+  row.names = FALSE,
+  caption = "Présentation des variables retenues et valeurs manquantes"
+)
+
+```
+
+
+
+Après extraction des variables sélectionnées, la base de travail sur la France compte **260** colonnes pour **6 770** élèves. 
+
+Un premier état des lieux montre que notre indicateur de score moyen en mathématiques `SCORE_MATH`) et le sexe (`SEXE`) ne contiennent aucune valeur manquante, et que `LIVRES_MAISON` (1,8 %), `TEMPS_DEVOIRS` (11,3 %) et `GOUT_MATHS\` (12,6 %) présentent des taux de non-réponse faibles à modérés. En revanche, `BRUIT_CLASSE` (36,4 %) et surtout `GOUT_COMPLEXITE` (60 %) affichent des taux de valeurs manquantes élevés, donc il faudra en tenir compte lors des analyses futur.
+
+**Analyse de la variable d’intérêt et des variables explicatives.**
+
+L’examen de la distribution de la variable d’intérêt (`SCORE_MATH`) permet  de situer le niveau général et la dispersion des résultats en mathématiques en France *(Figure 1)*. Sur l’échantillon français, le score moyen en mathématiques est de 468,2 points, avec une médiane à 470,8 points et un écart-type de 90,9 points **(Figure 1)**. La moitié centrale des élèves se situe entre 399,8 et 533,9 points, avec des scores allant de 223,4 à 729,6 points. Le seuil de 533,9 points permet ainsi d’isoler le quart d’élèves qui réussissent le mieux. 
+
+![Distribution du score en maths en France](../images/hist_score_maths.png){width="50%" fig-align="center" fig-pos="H"}
+
+
+Après avoir caractérisé le niveau en mathématiques, l’étude de quelques variables explicatives permet de décrire le profil général de l’échantillon français sur les cinq thèmes retenus. Du côté du rapport aux mathématiques, 36,8 % des élèves déclarent aimer la matière (« d’accord » ou « tout à fait d’accord » avec le fait qu’elle fasse partie de leurs matières préférées), contre 50,6 % qui ne sont pas de cet avis *(Figure 2)*. 
+
+Concernant les habitudes de travail, 37,9 % consacrent au moins 30 minutes par jour à leurs devoirs de mathématiques. Sur le plan du climat en classe, 55 % des élèves déclarent que le bruit et le désordre surviennent à chaque cours ou dans la plupart des cours (`BRUIT_CLASSE`), et 20,7 % disent apprécier les problèmes complexes (`GOUT_COMPLEXITE`). 
+
+Puis sur le plan sociodémographique et familial, l’échantillon est équilibré entre 50,3 % de filles et 49,7 % de garçons (`SEXE`).
+
+Enfin la modalité la plus fréquente pour le nombre de livres à la maison (`LIVRES_MAISON`) est de 26 à 100 livres (25,1 % des répondants, avec des frequences allant de 7,4 % à 25,1 % ). 
+
+![Répartition des éléves selon leur goût pour les mathématiques](../images/repartition_gout_pour_les_maths.png){width="50%" fig-align="center"}
+
+
+```{r}
+#| echo: false
+vars_qual <- c("GOUT_MATHS", "TEMPS_DEVOIRS", "BRUIT_CLASSE", "GOUT_COMPLEXITE", "SEXE", "LIVRES_MAISON")
+
+resume_qual <- do.call(rbind, lapply(vars_qual, function(v) {
+  x <- data_finale[[v]]
+  if (is.null(x) || all(is.na(x))) {
+    return(data.frame(
+      Variable = v,
+      Modalite_dominante = "Aucune donnée (NA)",
+      Part_dominante = "—",
+      Etendue_parts = "—"
+    ))
+  }
+  tab <- prop.table(table(x)) * 100
+  data.frame(
+    Variable = v,
+    Modalite_dominante = names(which.max(tab)),
+    Part_dominante = paste0(round(max(tab), 1), " %"),
+    Etendue_parts = paste0(round(min(tab), 1), " % à ", round(max(tab), 1), " %")
+  )
+}))
+
+knitr::kable(
+  resume_qual,
+  col.names = c("Variable", "Mode", "Part du mode", "Étendue des fréquences"),
+  row.names = FALSE,
+  caption = "Synthèse de la répartition des variables qualitatives"
+)
+```
+
+# Conclusion 
+
+Cette note exploratoire pose les bases de l’étude consacrée à l’identification d’éventuels profils d’élèves qui réussissent en mathématiques en France à partir des données PISA 2022. L’exploration de la base montre que l’échantillon français (6 770 élèves) et l’indicateur retenu (`SCORE_MATH`) offrent une base exploitable, sans valeur manquante sur la variable d’intérêt, avec une moyenne de 468,2 points et un seuil de 533,9 points permettant d’isoler le quart supérieur des élèves.
+
+   Les premières variables explicatives explorées autour des cinq thèmes donnent un premier aperçu de la diversité des profils scolaires, familiaux et sociaux. Cependant certaines variables issues du questionnaire élève présentent des taux de non-réponse importants (`BRUIT_CLASSE` à 36,4 % et `GOUT_COMPLEXITE` à 60 %), ce qui devra être pris en compte lors des croisements.
+   
+   La suite du projet consistera a faire des analyses bivariées afin de croiser `SCORE_MATH` avec l’ensemble des variables explicatives retenues et de confronter ces résultats aux hypothèses.
